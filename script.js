@@ -149,3 +149,6 @@ $('mus').onclick=function(){
 aud.addEventListener('playing',function(){armEv.forEach(function(n){document.removeEventListener(n,arm)})});
 startMusic();
 })();
+
+/* video load: video.js file se, baad mein */
+(function(){var t=document.createElement('script');t.src='video.js?v=2';document.body.appendChild(t)})();
