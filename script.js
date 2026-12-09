@@ -30,7 +30,7 @@ function party(){
 
 
 /* PIN */
-var PIN='1227',val='',pad=$('pad');
+var PIN='2712',val='',pad=$('pad');
 [].slice.call(pad.children).forEach(function(b){var k=b.dataset.k;b.onpointerdown=function(e){e.preventDefault();press(k)};b.onclick=function(e){if(e.detail===0)press(k)}});
 var fails=0;
 function draw(){[].slice.call($('dots').children).forEach(function(d,i){d.classList.toggle('f',i<val.length)})}
@@ -40,7 +40,7 @@ function press(k){
   if(val.length===4){
     if(val===PIN){$('err').textContent='Sahi PIN! Welcome Simran 💖';setTimeout(function(){go(1)},250)}
     else{fails++;var d=$('dots');d.classList.remove('bad');void d.offsetWidth;d.classList.add('bad');
-      $('err').textContent=fails>1?'Galat PIN! Hint: 12/27 yaani teri tareekh 💔':'Galat PIN! Phir se koshish karo 💔';
+      $('err').textContent=fails>1?'Galat PIN! Hint: 27/12 yaani teri tareekh 💔':'Galat PIN! Phir se koshish karo 💔';
       setTimeout(function(){val='';draw()},300)}
   }
 }
